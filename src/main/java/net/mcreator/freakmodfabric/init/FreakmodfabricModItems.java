@@ -1,0 +1,51 @@
+/*
+ *	MCreator note: This file will be REGENERATED on each build.
+ */
+package net.mcreator.freakmodfabric.init;
+
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.Registry;
+import net.minecraft.client.renderer.item.ItemProperties;
+import net.minecraft.client.renderer.item.ClampedItemPropertyFunction;
+
+import net.mcreator.freakmodfabric.item.SpongebobItem;
+import net.mcreator.freakmodfabric.item.FreakingotItem;
+import net.mcreator.freakmodfabric.item.FreakarmorItem;
+import net.mcreator.freakmodfabric.FreakmodfabricMod;
+
+public class FreakmodfabricModItems {
+	public static Item FREAKARMOR_HELMET;
+	public static Item FREAKARMOR_CHESTPLATE;
+	public static Item FREAKARMOR_LEGGINGS;
+	public static Item FREAKARMOR_BOOTS;
+	public static Item SPONGEBOB;
+	public static Item FREAKINGOT;
+	public static Item FREAKORE;
+	public static Item DEEPSLATE_FREAKORE;
+
+	public static void load() {
+		FREAKARMOR_HELMET = register("freakarmor_helmet", new FreakarmorItem.Helmet());
+		FREAKARMOR_CHESTPLATE = register("freakarmor_chestplate", new FreakarmorItem.Chestplate());
+		FREAKARMOR_LEGGINGS = register("freakarmor_leggings", new FreakarmorItem.Leggings());
+		FREAKARMOR_BOOTS = register("freakarmor_boots", new FreakarmorItem.Boots());
+		SPONGEBOB = register("spongebob", new SpongebobItem());
+		FREAKINGOT = register("freakingot", new FreakingotItem());
+		FREAKORE = register("freakore", new BlockItem(FreakmodfabricModBlocks.FREAKORE, new Item.Properties()));
+		DEEPSLATE_FREAKORE = register("deepslate_freakore", new BlockItem(FreakmodfabricModBlocks.DEEPSLATE_FREAKORE, new Item.Properties()));
+	}
+
+	public static void clientLoad() {
+	}
+
+	private static Item register(String registryName, Item item) {
+		return Registry.register(BuiltInRegistries.ITEM, new ResourceLocation(FreakmodfabricMod.MODID, registryName), item);
+	}
+
+	private static void registerBlockingProperty(Item item) {
+		ItemProperties.register(item, new ResourceLocation("blocking"), (ClampedItemPropertyFunction) ItemProperties.getProperty(Items.SHIELD, new ResourceLocation("blocking")));
+	}
+}

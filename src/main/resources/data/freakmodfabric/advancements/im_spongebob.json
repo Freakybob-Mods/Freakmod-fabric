@@ -1,0 +1,36 @@
+{
+  "display": {
+    "background": "freakmodfabric:textures/screens/box_obtained.png",
+    "icon": {
+      "item": "freakmodfabric:spongebob"
+    },
+    "title": {
+      "translate": "advancements.im_spongebob.title"
+    },
+    "description": {
+      "translate": "advancements.im_spongebob.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "im_spongebob_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "freakmodfabric:spongebob"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "freakmodfabric",
+  "version": "1.0.0",
+  "name": "Freakmodfabric",
+  "authors": [
+    "MCreator"
+  ],
+  "contact": {
+    "homepage": "https://mcreator.net",
+    "sources": ""
+  },
+  "license": "Not specified",
+  "accessWidener": "freakmodfabric.accesswidener",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.mcreator.freakmodfabric.FreakmodfabricMod"
+    ],
+    "client": [
+      "net.mcreator.freakmodfabric.ClientInit"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric": "*",
+    "minecraft": "~1.20",
+    "java": ">=17"
+  },
+  "mixins": [
+    "freakmodfabric.mixins.json"
+  ]
+}
