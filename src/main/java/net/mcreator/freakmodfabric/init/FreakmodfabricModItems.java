@@ -13,7 +13,13 @@ import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.client.renderer.item.ClampedItemPropertyFunction;
 
 import net.mcreator.freakmodfabric.item.SpongebobItem;
+import net.mcreator.freakmodfabric.item.FreakswordItem;
+import net.mcreator.freakmodfabric.item.FreakshovelItem;
+import net.mcreator.freakmodfabric.item.FreakpickaxeItem;
 import net.mcreator.freakmodfabric.item.FreakingotItem;
+import net.mcreator.freakmodfabric.item.FreakhoeItem;
+import net.mcreator.freakmodfabric.item.FreakcarrotItem;
+import net.mcreator.freakmodfabric.item.FreakaxeItem;
 import net.mcreator.freakmodfabric.item.FreakarmorItem;
 import net.mcreator.freakmodfabric.FreakmodfabricMod;
 
@@ -26,6 +32,13 @@ public class FreakmodfabricModItems {
 	public static Item FREAKINGOT;
 	public static Item FREAKORE;
 	public static Item DEEPSLATE_FREAKORE;
+	public static Item FREAKSWORD;
+	public static Item FREAKPICKAXE;
+	public static Item FREAKHOE;
+	public static Item FREAKAXE;
+	public static Item FREAKSHOVEL;
+	public static Item FREAKCARROT;
+	public static Item FREAKBLOCK;
 
 	public static void load() {
 		FREAKARMOR_HELMET = register("freakarmor_helmet", new FreakarmorItem.Helmet());
@@ -36,6 +49,13 @@ public class FreakmodfabricModItems {
 		FREAKINGOT = register("freakingot", new FreakingotItem());
 		FREAKORE = register("freakore", new BlockItem(FreakmodfabricModBlocks.FREAKORE, new Item.Properties()));
 		DEEPSLATE_FREAKORE = register("deepslate_freakore", new BlockItem(FreakmodfabricModBlocks.DEEPSLATE_FREAKORE, new Item.Properties()));
+		FREAKSWORD = register("freaksword", new FreakswordItem());
+		FREAKPICKAXE = register("freakpickaxe", new FreakpickaxeItem());
+		FREAKHOE = register("freakhoe", new FreakhoeItem());
+		FREAKAXE = register("freakaxe", new FreakaxeItem());
+		FREAKSHOVEL = register("freakshovel", new FreakshovelItem());
+		FREAKCARROT = register("freakcarrot", new FreakcarrotItem());
+		FREAKBLOCK = register("freakblock", new BlockItem(FreakmodfabricModBlocks.FREAKBLOCK, new Item.Properties()));
 	}
 
 	public static void clientLoad() {

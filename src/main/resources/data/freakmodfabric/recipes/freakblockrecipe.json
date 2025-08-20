@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "freakmodfabric:freakingot"
+    }
+  },
+  "result": {
+    "item": "freakmodfabric:freakblock",
+    "count": 1
+  }
+}

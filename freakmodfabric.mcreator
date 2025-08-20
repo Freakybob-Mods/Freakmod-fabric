@@ -77,6 +77,235 @@
       "compiles": true,
       "locked_code": false,
       "registry_name": "deepslate_freakore"
+    },
+    {
+      "name": "Freaksword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freaksword",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/freakmodfabric/item/FreakswordItem.java",
+          "src/main/resources/assets/freakmodfabric/models/item/freaksword.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakpickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakpickaxe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/freakmodfabric/item/FreakpickaxeItem.java",
+          "src/main/resources/assets/freakmodfabric/models/item/freakpickaxe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakhoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakhoe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/freakmodfabric/item/FreakhoeItem.java",
+          "src/main/resources/assets/freakmodfabric/models/item/freakhoe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/freakmodfabric/models/item/freakaxe.json",
+          "src/main/java/net/mcreator/freakmodfabric/item/FreakaxeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Freakshovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakshovel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/freakmodfabric/item/FreakshovelItem.java",
+          "src/main/resources/assets/freakmodfabric/models/item/freakshovel.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakcarrot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakcarrot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/freakmodfabric/models/item/freakcarrot.json",
+          "src/main/java/net/mcreator/freakmodfabric/item/FreakcarrotItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Freakblock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakblock"
+    },
+    {
+      "name": "Freakswordrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakswordrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakswordrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakpickaxerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakpickaxerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakpickaxerecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakaxerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakaxerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakaxerecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakshovelrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakshovelrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakshovelrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakhoerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakhoerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakhoerecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakblockrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakblockrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakblockrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Spongebobrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spongebobrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/spongebobrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakbootsrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakbootsrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakbootsrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freaklegginsrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freaklegginsrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freaklegginsrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakchestplaterecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakchestplaterecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakchestplaterecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakhelmetrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakhelmetrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakhelmetrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Freakcarrotrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "freakcarrotrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/freakmodfabric/recipes/freakcarrotrecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -93,7 +322,13 @@
       "advancements.im_spongebob.descr": "He\u0027s spongebob!",
       "advancements.im_spongebob.title": "Im Spongebob",
       "item_group.freakmodfabric.freaktab": "Freaktab",
-      "item.freakmodfabric.freakingot": "Freakingot"
+      "item.freakmodfabric.freakingot": "Freakingot",
+      "item.freakmodfabric.freaksword": "Freaksword",
+      "item.freakmodfabric.freakpickaxe": "Freakpickaxe",
+      "item.freakmodfabric.freakhoe": "Freakhoe",
+      "item.freakmodfabric.freakaxe": "Freakaxe",
+      "item.freakmodfabric.freakshovel": "Freakshovel",
+      "item.freakmodfabric.freakcarrot": "Freakcarrot"
     }
   },
   "metadata": {

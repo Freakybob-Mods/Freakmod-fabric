@@ -13,15 +13,18 @@ import net.mcreator.freakmodfabric.FreakmodfabricMod;
 public class FreakmodfabricModBlocks {
 	public static Block FREAKORE;
 	public static Block DEEPSLATE_FREAKORE;
+	public static Block FREAKBLOCK;
 
 	public static void load() {
 		FREAKORE = register("freakore", new FreakoreBlock());
 		DEEPSLATE_FREAKORE = register("deepslate_freakore", new DeepslateFreakoreBlock());
+		FREAKBLOCK = register("freakblock", new FreakblockBlock());
 	}
 
 	public static void clientLoad() {
 		FreakoreBlock.clientInit();
 		DeepslateFreakoreBlock.clientInit();
+		FreakblockBlock.clientInit();
 	}
 
 	private static Block register(String registryName, Block block) {
