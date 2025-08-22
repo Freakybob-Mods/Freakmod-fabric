@@ -8,8 +8,12 @@ import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.network.chat.Component;
 
+import net.mcreator.freakmodfabric.procedures.FreakswordRightclickedProcedure;
 import net.mcreator.freakmodfabric.init.FreakmodfabricModTabs;
 
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
@@ -45,6 +49,13 @@ public class FreakswordItem extends SwordItem {
 		}, 3, -2.4f, new Item.Properties());
 		ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT).register(content -> content.accept(this));
 		ItemGroupEvents.modifyEntriesEvent(FreakmodfabricModTabs.TAB_FREAKTAB).register(content -> content.accept(this));
+	}
+
+	@Override
+	public InteractionResultHolder<ItemStack> use(Level world, Player entity, InteractionHand hand) {
+		InteractionResultHolder<ItemStack> ar = super.use(world, entity, hand);
+		FreakswordRightclickedProcedure.execute(world, entity.getX(), entity.getY(), entity.getZ());
+		return ar;
 	}
 
 	@Override

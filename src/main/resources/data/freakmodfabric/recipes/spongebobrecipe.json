@@ -2,12 +2,22 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "aa",
-    "aa"
+    "aaa",
+    "bcb",
+    "dcd"
   ],
   "key": {
     "a": {
       "item": "freakmodfabric:freakingot"
+    },
+    "b": {
+      "item": "minecraft:white_concrete"
+    },
+    "c": {
+      "item": "minecraft:red_mushroom_block"
+    },
+    "d": {
+      "item": "minecraft:brown_mushroom_block"
     }
   },
   "result": {

@@ -12,6 +12,7 @@
 */
 package net.mcreator.freakmodfabric;
 
+import net.mcreator.freakmodfabric.init.FreakmodfabricModEntityRenderers;
 import net.mcreator.freakmodfabric.init.FreakmodfabricModBlocks;
 
 import net.fabricmc.api.Environment;
@@ -25,5 +26,6 @@ public class ClientInit implements ClientModInitializer {
 
 		FreakmodfabricModBlocks.clientLoad();
 
+		FreakmodfabricModEntityRenderers.load();
 	}
 }

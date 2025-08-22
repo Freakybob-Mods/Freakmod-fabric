@@ -13,16 +13,7 @@
     "recipeShapeless": false,
     "recipeSlots": [
       {
-        "value": ""
-      },
-      {
         "value": "CUSTOM:Freakingot"
-      },
-      {
-        "value": "CUSTOM:Freakingot"
-      },
-      {
-        "value": ""
       },
       {
         "value": "CUSTOM:Freakingot"
@@ -31,13 +22,22 @@
         "value": "CUSTOM:Freakingot"
       },
       {
-        "value": ""
+        "value": "Blocks.CONCRETE#0"
       },
       {
-        "value": ""
+        "value": "Blocks.RED_MUSHROOM_BLOCK"
       },
       {
-        "value": ""
+        "value": "Blocks.CONCRETE#0"
+      },
+      {
+        "value": "Blocks.BROWN_MUSHROOM_BLOCK"
+      },
+      {
+        "value": "Blocks.RED_MUSHROOM_BLOCK"
+      },
+      {
+        "value": "Blocks.BROWN_MUSHROOM_BLOCK"
       }
     ],
     "recipeReturnStack": {

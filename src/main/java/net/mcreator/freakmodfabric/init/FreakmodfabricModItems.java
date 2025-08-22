@@ -20,6 +20,7 @@ import net.mcreator.freakmodfabric.item.FreakingotItem;
 import net.mcreator.freakmodfabric.item.FreakhoeItem;
 import net.mcreator.freakmodfabric.item.FreakcarrotItem;
 import net.mcreator.freakmodfabric.item.FreakaxeItem;
+import net.mcreator.freakmodfabric.item.FreakarrowItem;
 import net.mcreator.freakmodfabric.item.FreakarmorItem;
 import net.mcreator.freakmodfabric.FreakmodfabricMod;
 
@@ -39,6 +40,10 @@ public class FreakmodfabricModItems {
 	public static Item FREAKSHOVEL;
 	public static Item FREAKCARROT;
 	public static Item FREAKBLOCK;
+	public static Item FREAKGRASS;
+	public static Item FREAKDIRT;
+	public static Item FREAKSTONE;
+	public static Item FREAKARROW;
 
 	public static void load() {
 		FREAKARMOR_HELMET = register("freakarmor_helmet", new FreakarmorItem.Helmet());
@@ -56,6 +61,10 @@ public class FreakmodfabricModItems {
 		FREAKSHOVEL = register("freakshovel", new FreakshovelItem());
 		FREAKCARROT = register("freakcarrot", new FreakcarrotItem());
 		FREAKBLOCK = register("freakblock", new BlockItem(FreakmodfabricModBlocks.FREAKBLOCK, new Item.Properties()));
+		FREAKGRASS = register("freakgrass", new BlockItem(FreakmodfabricModBlocks.FREAKGRASS, new Item.Properties()));
+		FREAKDIRT = register("freakdirt", new BlockItem(FreakmodfabricModBlocks.FREAKDIRT, new Item.Properties()));
+		FREAKSTONE = register("freakstone", new BlockItem(FreakmodfabricModBlocks.FREAKSTONE, new Item.Properties()));
+		FREAKARROW = register("freakarrow", new FreakarrowItem());
 	}
 
 	public static void clientLoad() {

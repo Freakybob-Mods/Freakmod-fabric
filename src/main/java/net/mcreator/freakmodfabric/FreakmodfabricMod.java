@@ -16,9 +16,13 @@ import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
 
 import net.mcreator.freakmodfabric.init.FreakmodfabricModTabs;
+import net.mcreator.freakmodfabric.init.FreakmodfabricModProcedures;
 import net.mcreator.freakmodfabric.init.FreakmodfabricModItems;
+import net.mcreator.freakmodfabric.init.FreakmodfabricModEntities;
 import net.mcreator.freakmodfabric.init.FreakmodfabricModBlocks;
+import net.mcreator.freakmodfabric.init.FreakmodfabricModBiomes;
 
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.api.ModInitializer;
 
 public class FreakmodfabricMod implements ModInitializer {
@@ -31,8 +35,15 @@ public class FreakmodfabricMod implements ModInitializer {
 
 		FreakmodfabricModTabs.load();
 
+		FreakmodfabricModEntities.load();
 		FreakmodfabricModBlocks.load();
 		FreakmodfabricModItems.load();
 
+		FreakmodfabricModProcedures.load();
+
+		FreakmodfabricModBiomes.loadEndBiomes();
+		ServerLifecycleEvents.SERVER_STARTING.register((server) -> {
+			FreakmodfabricModBiomes.load(server);
+		});
 	}
 }
